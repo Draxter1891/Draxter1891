@@ -16,10 +16,7 @@
   <a href="https://www.linkedin.com/in/tripathi-rishabh/">LinkedIn</a> •
   <a href="mailto:trishabh2001@gmail.com">Email</a>
 </p>
-<div align="center" style="margin-bottom: 20px;">
 
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDVuNjhkOWFobWVna3V2MWE1dXpqZjBiMmU4dDFlM3c1Y2RtenVjdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Y4ak9Ki2GZCbJxAnJD/giphy.gif" width="500" />
-</div>
 
 
 ## 🛠️ Tech Stack
@@ -61,3 +58,8 @@
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 `CI/CD` · `Performance Optimization`
+
+<div align="center" style="margin-bottom: 20px;">
+
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDVuNjhkOWFobWVna3V2MWE1dXpqZjBiMmU4dDFlM3c1Y2RtenVjdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Y4ak9Ki2GZCbJxAnJD/giphy.gif" width="500" />
+</div>
